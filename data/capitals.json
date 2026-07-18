@@ -1,0 +1,82 @@
+[
+  {
+    "name": { "common": "United States" },
+    "capital": ["Washington, D.C."],
+    "latlng": [38.8951, -77.0364],
+    "population": 331002651,
+    "region": "Americas",
+    "flags": { "svg": "https://flagcdn.com/us.svg" }
+  },
+  {
+    "name": { "common": "United Kingdom" },
+    "capital": ["London"],
+    "latlng": [51.5074, -0.1278],
+    "population": 67081000,
+    "region": "Europe",
+    "flags": { "svg": "https://flagcdn.com/gb.svg" }
+  },
+  {
+    "name": { "common": "India" },
+    "capital": ["New Delhi"],
+    "latlng": [28.6139, 77.2090],
+    "population": 1380004385,
+    "region": "Asia",
+    "flags": { "svg": "https://flagcdn.com/in.svg" }
+  },
+  {
+    "name": { "common": "Japan" },
+    "capital": ["Tokyo"],
+    "latlng": [35.6762, 139.6503],
+    "population": 125800000,
+    "region": "Asia",
+    "flags": { "svg": "https://flagcdn.com/jp.svg" }
+  },
+  {
+    "name": { "common": "Germany" },
+    "capital": ["Berlin"],
+    "latlng": [52.5200, 13.4050],
+    "population": 83240000,
+    "region": "Europe",
+    "flags": { "svg": "https://flagcdn.com/de.svg" }
+  },
+  {
+    "name": { "common": "France" },
+    "capital": ["Paris"],
+    "latlng": [48.8566, 2.3522],
+    "population": 67390000,
+    "region": "Europe",
+    "flags": { "svg": "https://flagcdn.com/fr.svg" }
+  },
+  {
+    "name": { "common": "Australia" },
+    "capital": ["Canberra"],
+    "latlng": [-35.2809, 149.1300],
+    "population": 25687000,
+    "region": "Oceania",
+    "flags": { "svg": "https://flagcdn.com/au.svg" }
+  },
+  {
+    "name": { "common": "Canada" },
+    "capital": ["Ottawa"],
+    "latlng": [45.4215, -75.6972],
+    "population": 38005238,
+    "region": "Americas",
+    "flags": { "svg": "https://flagcdn.com/ca.svg" }
+  },
+  {
+    "name": { "common": "Brazil" },
+    "capital": ["Brasília"],
+    "latlng": [-15.7938, -47.8828],
+    "population": 212600000,
+    "region": "Americas",
+    "flags": { "svg": "https://flagcdn.com/br.svg" }
+  },
+  {
+    "name": { "common": "South Africa" },
+    "capital": ["Pretoria"],
+    "latlng": [-25.7479, 28.2292],
+    "population": 59310000,
+    "region": "Africa",
+    "flags": { "svg": "https://flagcdn.com/za.svg" }
+  }
+]

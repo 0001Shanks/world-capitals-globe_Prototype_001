@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Capitals Matrix Globe</title>
+    
+    <!-- Cesium Widgets Stylesheet loaded from public assets path -->
+    <link rel="stylesheet" href="/assets/cesium/Widgets/widgets.css">
+    
+    <!-- Typography Design Foundations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Modular Layout Styling Subsystems -->
+  <script type="module" crossorigin src="/assets/index-6fOWws_M.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C_ofSnoC.css">
+</head>
+<body>
+
+    <!-- Fullscreen 3D WebGL Globe Viewport Canvas Context -->
+    <div id="cesiumContainer"></div>
+
+    <!-- HUD Centralized Toast System Notifications Floating Layer Container -->
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <!-- Fullscreen Splash Application Loading Screen Overlay Layer -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loader-content">
+            <h1 class="loader-title">WORLD CAPITALS</h1>
+            <div class="spinner-box">
+                <div class="spinner-element"></div>
+            </div>
+            <p id="loadingStatus" class="status-msg-text">Initializing Core Subsystems...</p>
+        </div>
+    </div>
+
+    <!-- UI Cockpit Interface Control HUD Interaction Layer -->
+    <div id="uiOverlay" class="ui-overlay hidden">
+        
+        <!-- Header Controls Cockpit Form Search Bar Component -->
+        <header class="app-header">
+            <div class="branding-group">
+                <h1>Matrix<span>Globe</span></h1>
+            </div>
+            <div class="search-wrapper">
+                <form id="searchForm" class="search-form-control glass-panel" autocomplete="off">
+                    <span class="search-icon">⌕</span>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input-field"
+                        placeholder="Enter country or capital city..." 
+                        aria-label="Search Country or Capital Database Matrix"
+                    />
+                    <button type="button" id="clearSearchBtn" class="btn-icon-action clear-btn hidden" title="Clear search entries">×</button>
+                    <button type="submit" id="searchSubmitBtn" class="btn-icon-action">ENGAGE</button>
+                </form>
+            </div>
+        </header>
+
+        <!-- Slideout Demographics Data Glassmorphism Info Card Component -->
+        <main id="infoCard" class="info-card-panel glass-panel hidden">
+            <div class="card-header-layout">
+                <div class="title-details">
+                    <h2 id="infoCountryName">Country</h2>
+                    <p id="infoCapitalName">Capital</p>
+                </div>
+                <button id="closeInfoCardBtn" class="btn-icon-action" title="Close Demographics Information Panel">✕</button>
+            </div>
+            
+            <div class="flag-display-viewport">
+                <img id="infoFlag" src="" alt="Geographic Sovereign Flag Display" class="hidden" />
+            </div>
+            
+            <div class="data-grid-layout">
+                <div class="data-row-item">
+                    <span class="label-field">REGION</span>
+                    <span id="infoRegion" class="value-field">—</span>
+                </div>
+                <div class="data-row-item">
+                    <span class="label-field">POPULATION</span>
+                    <span id="infoPopulation" class="value-field highlight">—</span>
+                </div>
+                <div class="data-row-item">
+                    <span class="label-field">LATITUDE</span>
+                    <span id="infoLatitude" class="value-field">—</span>
+                </div>
+                <div class="data-row-item">
+                    <span class="label-field">LONGITUDE</span>
+                    <span id="infoLongitude" class="value-field">—</span>
+                </div>
+            </div>
+        </main>
+        
+    </div>
+
+    <!-- Vite Modular Entry Point -->
+</body>
+</html>
