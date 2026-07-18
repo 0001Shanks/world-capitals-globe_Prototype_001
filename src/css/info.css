@@ -1,0 +1,74 @@
+/* --- Glassmorphic Population & Geographic Card Panel --- */
+.info-card-panel {
+  position: absolute;
+  top: 94px;
+  left: 24px;
+  width: 380px;
+  padding: 24px;
+  transform: translateX(0);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s;
+}
+
+.info-card-panel.hidden {
+  transform: translateX(-420px);
+  opacity: 0;
+  display: block !important; /* Retains element configuration space to support smooth exit tracking transition slideouts */
+  pointer-events: none;
+}
+
+.card-header-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.title-details h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.flag-display-viewport {
+  width: 100%;
+  height: 160px;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+.flag-display-viewport img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.data-grid-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.data-row-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.data-row-item .label-field {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #8fa3bf;
+}
+
+.data-row-item .value-field {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.value-field.highlight {
+  color: #00e1ff;
+}

@@ -1,0 +1,100 @@
+/* --- Base Engine Canvas and Reset Layer --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-primary, #04080f);
+  font-family: var(--font-main, 'Rajdhani', sans-serif);
+  color: var(--text-primary, #ffffff);
+}
+
+#app-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#cesium-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* --- Centered Fullscreen Loading Screen Overlay --- */
+#loadingOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #04080f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  transition: opacity 0.6s ease-in-out;
+}
+
+#loadingOverlay.fade-out { 
+  opacity: 0; 
+  pointer-events: none;
+}
+
+.loader-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.loader-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 6px;
+  color: #ffffff;
+  margin-bottom: 24px;
+  text-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+}
+
+.spinner-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.spinner-element {
+  width: 60px;
+  height: 60px;
+  border: 3px solid rgba(0, 255, 204, 0.1);
+  border-top-color: #00ffcc;
+  border-radius: 50%;
+  animation: spinner-rotation 1s linear infinite;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.2);
+}
+
+.status-msg-text {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #8fa3bf;
+}
+@keyframes spinner-rotation { to { transform: rotate(360deg); } }
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; color: #fff; }
+}
